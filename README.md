@@ -2,7 +2,7 @@
 
 Sitio público de Honorlux en GitHub Pages.
 
-- `/puestito/`: página de Puestito, con su política de privacidad, términos y normas de la comunidad, y cómo borrar la cuenta.
+- `/puestito/`: página de Puestito, con su política de privacidad, términos y normas de la comunidad, cómo borrar la cuenta y la página de cada puesto (`puesto/`).
 - `/playground/privacidad/`: política de privacidad de Playground: Chunches (español e inglés).
 - `/index.html`: portada del estudio, con una línea por proyecto.
 
